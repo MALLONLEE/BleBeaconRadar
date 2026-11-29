@@ -1,0 +1,34 @@
+# Gradle / Kotlin / IDE
+.gradle/
+.kotlin/
+build/
+**/build/
+.cxx/
+.idea/
+*.iml
+
+# 每台机器不同的本机 SDK 路径
+local.properties
+
+# 签名密钥与明文密码：绝不入库
+release.jks
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# 构建产物（APK 放 GitHub Releases，不进仓库）
+*.apk
+*.aab
+*.ap_
+*.hprof
+
+# 原始头像素材与图标预览（含真实照片，仅本地保留）
+tools/avatar_source.png
+ic_launcher_foreground_preview.png
+ic_launcher_preview.png
+ic_launcher_preview_48.png
+
+# 系统杂项
+.DS_Store
+Thumbs.db

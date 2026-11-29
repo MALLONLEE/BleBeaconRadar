@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 前景改用 108dp 位图：用户提供的卡通插画细节多，转矢量会丢失发丝/眼睛高光。
+     生成脚本已把构图收进中央 64% 安全区，任何遮罩都不会裁到孩子头像。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+</adaptive-icon>
