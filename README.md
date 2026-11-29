@@ -26,7 +26,7 @@
 
 ## 二、安装
 
-**已经编译好并签名的 APK**：见本仓库 Releases 页面的 `信标雷达-v0.3.0.apk`（6.7 MB）；
+**已经编译好并签名的 APK**：见本仓库 Releases 页面的 `BeaconRadar-v0.3.0.apk`（6.7 MB）；
 自己构建的话产物在 `app/build/outputs/apk/release/app-release.apk`。
 
 包名 `com.beaconradar`，版本 0.3.0（versionCode 8），最低 Android 8.0，目标 Android 14。
